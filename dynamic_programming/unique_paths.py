@@ -6,6 +6,7 @@ class Solution:
             for j in range(1,n):
                 dp[i][j] = dp[i-1][j]+dp[i][j-1]
         return dp[-1][-1]
+      #before solving we build the necessary requirements 
       #state
       #recurrence
       #base
